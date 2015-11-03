@@ -1,4 +1,5 @@
 所有函数都是基于jquery的扩展；
+
 checkNetwork 检测网络，只执行基本的网络状态识别；
 
 isRetina     识别retina屏
