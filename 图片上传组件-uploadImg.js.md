@@ -1,5 +1,5 @@
 支持移动端上传，基于jquery，使用范例：
-$('.add_photo_btn').Mobile_upload({
+<pre>$('.add_photo_btn').Mobile_upload({
       multiple:true, //多图上传
       ajax:{
           url:st.cfg.upload,   //ajax上传的接口地址
@@ -10,3 +10,4 @@ $('.add_photo_btn').Mobile_upload({
       callback:function(result,name,postName){  //上传成功后的回调
       }
 });
+</pre>
