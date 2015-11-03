@@ -1,1 +1,0 @@
-parseUrl.JS  用于解析url字符串，原理的是利用A标签，可以像使用location一样使用。
